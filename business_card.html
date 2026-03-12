@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sathwika Nevoori – Business Card</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Segoe UI", sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:#d6e1e3;
+}
+
+h1{
+letter-spacing:6px;
+font-weight:400;
+color:#355d6b;
+margin-bottom:35px;
+}
+
+.card-container{
+perspective:1200px;
+}
+
+.card{
+width:440px;
+height:260px;
+position:relative;
+transform-style:preserve-3d;
+transition:transform .8s ease;
+}
+
+.card-container:hover .card{
+transform:rotateY(180deg);
+}
+
+.side{
+position:absolute;
+width:100%;
+height:100%;
+border-radius:24px;
+backface-visibility:hidden;
+display:flex;
+align-items:center;
+padding:35px;
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.front{
+background:linear-gradient(145deg,#1f3a4d,#2f5368);
+color:#f5f7f8;
+}
+
+.profile{
+width:95px;
+height:95px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #7fd3cf;
+margin-right:25px;
+}
+
+.info{
+display:flex;
+flex-direction:column;
+}
+
+.name{
+font-size:28px;
+font-weight:600;
+margin-bottom:6px;
+}
+
+.role{
+letter-spacing:3px;
+font-size:15px;
+color:#7fd3cf;
+margin-bottom:20px;
+}
+
+.buttons{
+display:flex;
+gap:12px;
+}
+
+.btn{
+padding:8px 18px;
+border:2px solid #6fbec0;
+color:#7fd3cf;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+background:#7fd3cf;
+color:#1f3a4d;
+}
+
+.back{
+background:linear-gradient(145deg,#1f3a4d,#2f5368);
+color:white;
+flex-direction:column;
+justify-content:center;
+text-align:center;
+transform:rotateY(180deg);
+}
+
+.bio{
+max-width:320px;
+margin-bottom:18px;
+line-height:1.6;
+color:#c8e7e5;
+}
+
+.contact{
+margin:4px 0;
+}
+
+.back .btn{
+margin-top:15px;
+}
+
+.flip-text{
+margin-top:25px;
+letter-spacing:3px;
+color:#6fbec0;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>SATHWIKA NEVOORI — BUSINESS CARD</h1>
+
+<div class="card-container">
+
+<div class="card">
+
+<div class="side front">
+
+<img src="profile.jpg.jpeg" class="profile">
+
+<div class="info">
+
+<div class="name">Sathwika Nevoori</div>
+
+<div class="role">COMPUTER SCIENCE STUDENT</div>
+
+<div class="buttons">
+<a class="btn" href="#">GitHub</a>
+<a class="btn" href="#">LinkedIn</a>
+</div>
+
+</div>
+
+</div>
+
+<div class="side back">
+
+<div class="bio">
+I’m a computer science student interested in software development,
+UI design, and building practical applications. I enjoy learning new
+technologies and working on projects that solve real problems.
+</div>
+
+<div class="contact">📧 sathwika@email.com</div>
+<div class="contact">📞 +1 123-456-7890</div>
+
+<a class="btn" href="#">Contact Me</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="flip-text">— HOVER TO FLIP —</div>
+
+</body>
+</html>
